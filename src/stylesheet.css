@@ -44,3 +44,12 @@
     border: 2px solid -st-accent-color;
     background-color: st-transparentize(-st-accent-color, 0.8);
 }
+
+#panel .panel-button.adjust-window-brightness-indicator {
+    -natural-hpadding: 6px;
+    -minimum-hpadding: 4px;
+}
+
+#panel .panel-button.adjust-window-brightness-indicator .system-status-icon {
+    margin: 0;
+}

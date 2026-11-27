@@ -61,6 +61,7 @@ export const BrightnessIndicator = GObject.registerClass(
             this._unlinkIcon = unlinkIcon;
             this._onStep = onStep;
             this._selectAreaId = 0;
+            this.add_style_class_name('adjust-window-brightness-indicator');
             this.menu.actor.add_style_class_name('adjust-window-brightness-menu');
 
             this.add_child(
