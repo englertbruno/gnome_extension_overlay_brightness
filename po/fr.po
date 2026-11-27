@@ -1,0 +1,222 @@
+# Machine translation, not yet reviewed by a native speaker.
+# French translation of gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com.
+# Copyright (C) 2026 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-adjust-window-"
+"brightness@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_overlay_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:41+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: fr\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Review-Status: machine\n"
+
+#. Translators: two texts joined by a middle dot: a display's brand and connector in
+#. the menu, such as “Dell · DP-1”, and an application and its brightness in the
+#. on-screen display after a shortcut, such as “Firefox · 90%”.
+#: src/extension.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#. Translators: heading of the preferences group with the step size.
+#: src/preferences/adjustmentGroup.js
+msgid "Adjustment"
+msgstr "Réglage"
+
+#: src/preferences/adjustmentGroup.js
+msgid "Percentage points per shortcut press or scroll over the top-bar icon"
+msgstr ""
+"Points de pourcentage par appui sur le raccourci ou par défilement sur "
+"l’icône de la barre supérieure"
+
+#. Translators: how many percentage points one shortcut press or scroll changes
+#. the brightness.
+#: src/preferences/adjustmentGroup.js
+msgid "Step"
+msgstr "Pas"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid ""
+"Adjusting a focused window sets the brightness of every window of its "
+"application"
+msgstr ""
+"Régler une fenêtre active définit la luminosité de toutes les fenêtres de "
+"son application"
+
+#. Translators: tooltip of the button that removes an application's
+#. remembered brightness.
+#: src/preferences/rememberedAppsGroup.js
+msgid "Forget"
+msgstr "Oublier"
+
+#. Translators: screen-reader name of the button that removes an application's
+#. remembered brightness. %s is the application's name, such as “Text Editor”.
+#: src/preferences/rememberedAppsGroup.js
+#, javascript-format
+msgid "Forget %s"
+msgstr "Oublier %s"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid "No application has been adjusted"
+msgstr "Aucune application n’a été réglée"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid "Remembered Applications"
+msgstr "Applications mémorisées"
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "Saisir le nouveau raccourci"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "Combinaison réservée ou non valide"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "Modifier le raccourci"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "Effacer le raccourci"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "Désactivé"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "Appuyez sur Échap pour annuler"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "Définir le raccourci"
+
+#: src/preferences/shortcutsGroup.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "Un autre raccourci de cette extension utilise déjà ces touches"
+
+#. Translators: description above the list of shortcuts. “Brighter” and
+#. “dimmer” are its first two shortcuts, which change the brightness.
+#: src/preferences/shortcutsGroup.js
+msgid "Brighter and dimmer change every window of the focused application"
+msgstr ""
+"L’augmentation et la diminution de la luminosité s’appliquent à toutes les "
+"fenêtres de l’application active"
+
+#. Translators: name of a keyboard shortcut's action: make the focused
+#. window brighter.
+#: src/preferences/shortcutsGroup.js
+msgid "Brighter focused window"
+msgstr "Augmenter la luminosité de la fenêtre active"
+
+#. Translators: name of a keyboard shortcut's action: make the focused
+#. window dimmer.
+#: src/preferences/shortcutsGroup.js
+msgid "Dimmer focused window"
+msgstr "Diminuer la luminosité de la fenêtre active"
+
+#. Translators: name of a keyboard shortcut's action: start dragging out a
+#. screen area whose brightness is then adjusted.
+#: src/preferences/shortcutsGroup.js
+msgid "Select an area"
+msgstr "Sélectionner une zone"
+
+#: src/prefs.js
+msgid "Applications"
+msgstr "Applications"
+
+#: src/prefs.js
+msgid "General"
+msgstr "Général"
+
+#: src/prefs.js
+msgid "Shortcuts"
+msgstr "Raccourcis"
+
+#. Translators: a brightness level, such as 55%. %d is the number, %% the percent sign.
+#: src/shared/brightness.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d %%"
+
+#. Translators: menu title of a saved screen area: its number, then its width × height
+#. in pixels, such as “Area 1 · 640×480”.
+#: src/shared/brightness.js
+#, javascript-format
+msgid "Area %1$d · %2$d×%3$d"
+msgstr "Zone %1$d · %2$d×%3$d"
+
+#. Translators: name of a display's slider for screen readers: its model, then its
+#. connector, such as “DELL U2720Q (DP-1)”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s (%2$s)"
+
+#. Translators: menu title of the built-in display, such as a laptop's screen.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "Écran intégré"
+
+#. Translators: The top bar button's name for screen readers, not the
+#. extension's name; translate it.
+#: src/ui/indicator.js
+msgid "Adjust Window Brightness"
+msgstr "Régler la luminosité de la fenêtre"
+
+#: src/ui/indicator.js
+msgid "All displays"
+msgstr "Tous les écrans"
+
+#: src/ui/indicator.js
+msgid "Areas"
+msgstr "Zones"
+
+#: src/ui/indicator.js
+msgid "Displays"
+msgstr "Écrans"
+
+#: src/ui/indicator.js
+msgid "Focused Window"
+msgstr "Fenêtre active"
+
+#. Translators: name of the toggle button that makes one slider set every
+#. display.
+#: src/ui/indicator.js
+msgid "Link displays"
+msgstr "Lier les écrans"
+
+#: src/ui/indicator.js
+msgid "No adjustable window is focused"
+msgstr "Aucune fenêtre réglable n’est active"
+
+#. Translators: screen-reader name of the button that deletes a saved screen
+#. area. %d is the area's number as its row shows it, such as 1 in “Area 1”.
+#: src/ui/indicator.js
+#, javascript-format
+msgid "Remove area %d"
+msgstr "Supprimer la zone %d"
+
+#: src/ui/indicator.js
+msgid "Reset All"
+msgstr "Tout réinitialiser"
+
+#: src/ui/indicator.js
+msgid "Select Area…"
+msgstr "Sélectionner une zone…"
+
+#: src/ui/indicator.js
+msgid "Settings"
+msgstr "Paramètres"

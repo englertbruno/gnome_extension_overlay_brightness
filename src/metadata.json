@@ -1,0 +1,13 @@
+{
+    "description": "Adjusts the brightness of a window, a selected screen area or a whole display, from 10% to 200%.\n\nThe extension changes pixel colours in the compositor. It does not use DDC/CI, the backlight or the display's gamma, so it works on any screen.\n\n* Window brightness is remembered per application and applies to all of its windows.\n* Display and area brightness are saved and restored after login or unlock.\n* Use the top-bar menu or keyboard shortcuts.\n\nThe mouse pointer is not adjusted, and screenshots and screencasts include the adjustment. While an adjustment is active, fullscreen windows are composited instead of being shown directly.",
+    "name": "Adjust Window Brightness",
+    "settings-schema": "org.gnome.shell.extensions.gnome-extension-adjust-window-brightness",
+    "shell-version": ["50", "51"],
+    "url": "https://github.com/englertbruno/gnome_extension_overlay_brightness",
+    "uuid": "gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com",
+    "gettext-domain": "gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com",
+    "donations": {
+        "buymeacoffee": "brunoenglert"
+    },
+    "version": 2611262313
+}

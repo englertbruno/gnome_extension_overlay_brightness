@@ -1,0 +1,10 @@
+src/extension.js
+src/preferences/adjustmentGroup.js
+src/preferences/rememberedAppsGroup.js
+src/preferences/shortcutWidget.js
+src/preferences/shortcutWidget.ui
+src/preferences/shortcutsGroup.js
+src/prefs.js
+src/shared/brightness.js
+src/ui/displayLabel.js
+src/ui/indicator.js

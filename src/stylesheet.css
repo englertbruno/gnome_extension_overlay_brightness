@@ -1,0 +1,46 @@
+/* SPDX-FileCopyrightText: 2026 Bruno Englert
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+
+.adjust-window-brightness-menu .adjust-window-brightness-slider-item {
+    spacing: 6px;
+}
+
+.adjust-window-brightness-slider-header {
+    spacing: 6px;
+}
+
+.adjust-window-brightness-display-label {
+    font-size: 0.6em;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: rgba(10, 10, 10, 0.9);
+    padding: 0.25em 0.45em;
+}
+
+.adjust-window-brightness-percent {
+    font-feature-settings: "tnum";
+}
+
+.adjust-window-brightness-menu .adjust-window-brightness-link-button,
+.adjust-window-brightness-menu .adjust-window-brightness-remove-button {
+    padding: 0.4em;
+}
+
+.adjust-window-brightness-menu .adjust-window-brightness-link-button:checked {
+    color: -st-accent-fg-color;
+    background-color: -st-accent-color;
+}
+
+.adjust-window-brightness-menu .adjust-window-brightness-link-button:checked:hover {
+    background-color: st-lighten(-st-accent-color, 4%);
+}
+
+.adjust-window-brightness-menu .adjust-window-brightness-link-button:checked:active {
+    background-color: st-lighten(-st-accent-color, 9%);
+}
+
+.adjust-window-brightness-band {
+    border: 2px solid -st-accent-color;
+    background-color: st-transparentize(-st-accent-color, 0.8);
+}

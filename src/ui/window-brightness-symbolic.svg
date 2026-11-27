@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bruno Englert -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+    <path d="M2.5 1H13.5C15.625 1 16 1.375 16 3.5V5.5H15V4H1V12.5C1 13.775 1.225 14 2.5 14H5V15H2.5C0.375 15 0 14.625 0 12.5V3.5C0 1.375 0.375 1 2.5 1Z" fill="#2e3436"/>
+    <path d="M13.5 10.5A3 3 0 1 1 7.5 10.5A3 3 0 1 1 13.5 10.5ZM10.5 8.5A2 2 0 0 0 10.5 12.5Z" fill="#2e3436" fill-rule="evenodd"/>
+    <path d="M10 5H11V6.5H10ZM14.5 10H16V11H14.5ZM10 14.5H11V16H10ZM5 10H6.5V11H5Z" fill="#2e3436"/>
+    <path d="M13.682 8.025L14.743 6.964L14.036 6.257L12.975 7.318ZM7.318 12.975L6.257 14.036L6.964 14.743L8.025 13.682Z" fill="#2e3436"/>
+    <path d="M8.025 7.318L6.964 6.257L6.257 6.964L7.318 8.025ZM12.975 13.682L14.036 14.743L14.743 14.036L13.682 12.975Z" fill="#2e3436"/>
+</svg>

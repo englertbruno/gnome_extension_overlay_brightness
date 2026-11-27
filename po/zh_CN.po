@@ -1,0 +1,216 @@
+# Machine translation, not yet reviewed by a native speaker.
+# Simplified Chinese translation of gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com.
+# Copyright (C) 2026 Bruno Englert
+# This file is distributed under the same license as the gnome-extension-adjust-window-brightness@bruno.englert.gitlab.com package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-extension-adjust-window-"
+"brightness@bruno.englert.gitlab.com\n"
+"Report-Msgid-Bugs-To: https://github.com/englertbruno/"
+"gnome_extension_overlay_brightness/issues\n"
+"PO-Revision-Date: 2026-11-25 18:41+0100\n"
+"Last-Translator: Machine translation\n"
+"Language-Team: zh_CN\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Review-Status: machine\n"
+
+#. Translators: two texts joined by a middle dot: a display's brand and connector in
+#. the menu, such as “Dell · DP-1”, and an application and its brightness in the
+#. on-screen display after a shortcut, such as “Firefox · 90%”.
+#: src/extension.js src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s · %2$s"
+msgstr "%1$s · %2$s"
+
+#. Translators: heading of the preferences group with the step size.
+#: src/preferences/adjustmentGroup.js
+msgid "Adjustment"
+msgstr "调节"
+
+#: src/preferences/adjustmentGroup.js
+msgid "Percentage points per shortcut press or scroll over the top-bar icon"
+msgstr "每次按下快捷键或在顶栏图标上滚动时改变的百分点"
+
+#. Translators: how many percentage points one shortcut press or scroll changes
+#. the brightness.
+#: src/preferences/adjustmentGroup.js
+msgid "Step"
+msgstr "步长"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid ""
+"Adjusting a focused window sets the brightness of every window of its "
+"application"
+msgstr "调节焦点窗口会设置其所属应用所有窗口的亮度"
+
+#. Translators: tooltip of the button that removes an application's
+#. remembered brightness.
+#: src/preferences/rememberedAppsGroup.js
+msgid "Forget"
+msgstr "忘记"
+
+#. Translators: screen-reader name of the button that removes an application's
+#. remembered brightness. %s is the application's name, such as “Text Editor”.
+#: src/preferences/rememberedAppsGroup.js
+#, javascript-format
+msgid "Forget %s"
+msgstr "忘记 %s"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid "No application has been adjusted"
+msgstr "尚未调节任何应用"
+
+#: src/preferences/rememberedAppsGroup.js
+msgid "Remembered Applications"
+msgstr "已记住的应用"
+
+#: src/preferences/shortcutWidget.js src/preferences/shortcutWidget.ui
+msgid "Enter the new shortcut"
+msgstr "输入新的快捷键"
+
+#: src/preferences/shortcutWidget.js
+msgid "Reserved or invalid binding"
+msgstr "保留或无效的组合键"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Change Shortcut"
+msgstr "更改快捷键"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Clear Shortcut"
+msgstr "清除快捷键"
+
+#. Shown in place of a keyboard shortcut when none is set.
+#: src/preferences/shortcutWidget.ui
+msgid "Disabled"
+msgstr "已禁用"
+
+#. Esc is the Escape key; name it as keyboards in your language label it.
+#: src/preferences/shortcutWidget.ui
+msgid "Press Esc to cancel"
+msgstr "按 Esc 以取消"
+
+#: src/preferences/shortcutWidget.ui
+msgid "Set Shortcut"
+msgstr "设置快捷键"
+
+#: src/preferences/shortcutsGroup.js
+msgid "Another shortcut of this extension already uses these keys"
+msgstr "此扩展的另一个快捷键已在使用这些按键"
+
+#. Translators: description above the list of shortcuts. “Brighter” and
+#. “dimmer” are its first two shortcuts, which change the brightness.
+#: src/preferences/shortcutsGroup.js
+msgid "Brighter and dimmer change every window of the focused application"
+msgstr "提高和降低亮度会作用于焦点应用的所有窗口"
+
+#. Translators: name of a keyboard shortcut's action: make the focused
+#. window brighter.
+#: src/preferences/shortcutsGroup.js
+msgid "Brighter focused window"
+msgstr "提高焦点窗口亮度"
+
+#. Translators: name of a keyboard shortcut's action: make the focused
+#. window dimmer.
+#: src/preferences/shortcutsGroup.js
+msgid "Dimmer focused window"
+msgstr "降低焦点窗口亮度"
+
+#. Translators: name of a keyboard shortcut's action: start dragging out a
+#. screen area whose brightness is then adjusted.
+#: src/preferences/shortcutsGroup.js
+msgid "Select an area"
+msgstr "选择区域"
+
+#: src/prefs.js
+msgid "Applications"
+msgstr "应用"
+
+#: src/prefs.js
+msgid "General"
+msgstr "常规"
+
+#: src/prefs.js
+msgid "Shortcuts"
+msgstr "快捷键"
+
+#. Translators: a brightness level, such as 55%. %d is the number, %% the percent sign.
+#: src/shared/brightness.js
+#, javascript-format
+msgid "%d%%"
+msgstr "%d%%"
+
+#. Translators: menu title of a saved screen area: its number, then its width × height
+#. in pixels, such as “Area 1 · 640×480”.
+#: src/shared/brightness.js
+#, javascript-format
+msgid "Area %1$d · %2$d×%3$d"
+msgstr "区域 %1$d · %2$d×%3$d"
+
+#. Translators: name of a display's slider for screen readers: its model, then its
+#. connector, such as “DELL U2720Q (DP-1)”.
+#: src/ui/displayLabel.js
+#, javascript-format
+msgid "%1$s (%2$s)"
+msgstr "%1$s（%2$s）"
+
+#. Translators: menu title of the built-in display, such as a laptop's screen.
+#: src/ui/displayLabel.js
+msgid "Built-in display"
+msgstr "内置显示器"
+
+#. Translators: The top bar button's name for screen readers, not the
+#. extension's name; translate it.
+#: src/ui/indicator.js
+msgid "Adjust Window Brightness"
+msgstr "调整窗口亮度"
+
+#: src/ui/indicator.js
+msgid "All displays"
+msgstr "所有显示器"
+
+#: src/ui/indicator.js
+msgid "Areas"
+msgstr "区域"
+
+#: src/ui/indicator.js
+msgid "Displays"
+msgstr "显示器"
+
+#: src/ui/indicator.js
+msgid "Focused Window"
+msgstr "焦点窗口"
+
+#. Translators: name of the toggle button that makes one slider set every
+#. display.
+#: src/ui/indicator.js
+msgid "Link displays"
+msgstr "显示器亮度联动"
+
+#: src/ui/indicator.js
+msgid "No adjustable window is focused"
+msgstr "没有可调节的焦点窗口"
+
+#. Translators: screen-reader name of the button that deletes a saved screen
+#. area. %d is the area's number as its row shows it, such as 1 in “Area 1”.
+#: src/ui/indicator.js
+#, javascript-format
+msgid "Remove area %d"
+msgstr "移除区域 %d"
+
+#: src/ui/indicator.js
+msgid "Reset All"
+msgstr "全部重置"
+
+#: src/ui/indicator.js
+msgid "Select Area…"
+msgstr "选择区域…"
+
+#: src/ui/indicator.js
+msgid "Settings"
+msgstr "设置"

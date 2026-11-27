@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Bruno Englert -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-extension-adjust-window-brightness"
+    path="/org/gnome/shell/extensions/gnome-extension-adjust-window-brightness/">
+    <key name="display-brightness" type="a{si}">
+      <default>{}</default>
+      <summary>Display brightness</summary>
+      <description>Brightness in percent (10 to 200) per display, keyed by vendor:product:serial; a display with an empty serial also gets :connector. Displays at 100% have no entry.</description>
+    </key>
+    <key name="link-displays" type="b">
+      <default>false</default>
+      <summary>Link displays</summary>
+      <description>Show one slider that sets every display, instead of one slider per display.</description>
+    </key>
+    <key name="app-brightness" type="a{si}">
+      <default>{}</default>
+      <summary>Application brightness</summary>
+      <description>Brightness in percent (10 to 200) for every window of an application, keyed by desktop file ID or wm-class:CLASS. Applications at 100% have no entry.</description>
+    </key>
+    <key name="areas" type="a(iiiii)">
+      <default>[]</default>
+      <summary>Screen areas</summary>
+      <description>Adjusted screen areas as x, y, width and height in stage coordinates, followed by the brightness in percent (10 to 200).</description>
+    </key>
+    <key name="step" type="i">
+      <range min="1" max="50"/>
+      <default>5</default>
+      <summary>Brightness step</summary>
+      <description>Percentage points added or removed by a shortcut or by scrolling over the top-bar icon.</description>
+    </key>
+    <key name="brighter-focused-window" type="as">
+      <default><![CDATA[['<Super><Alt>Page_Up']]]></default>
+      <summary>Make the focused window's application brighter</summary>
+    </key>
+    <key name="dimmer-focused-window" type="as">
+      <default><![CDATA[['<Super><Alt>Page_Down']]]></default>
+      <summary>Make the focused window's application dimmer</summary>
+    </key>
+    <key name="select-area" type="as">
+      <default><![CDATA[['<Super><Alt>b']]]></default>
+      <summary>Select a screen area to adjust</summary>
+    </key>
+  </schema>
+</schemalist>
